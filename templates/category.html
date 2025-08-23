@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ track }} Track</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+  <div class="background"></div>
+  
+  <nav class="navbar">
+    <h2>{{ module|capitalize }} – {{ track|capitalize }} Track</h2>
+    <a href="{{ url_for('learn_hub') }}" class="back-link">← Back</a>
+  </nav>
+
+  <main class="category-container">
+    
+    <!-- Progress Bar -->
+    <section class="progress-section">
+      <p class="progress-label">Progress</p>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 0%;"></div>
+      </div>
+    </section>
+
+    <!-- Pre-Assessment -->
+    <section class="assessment-section">
+      <a href="{{ url_for('pre_assessment', module=module, track=track) }}">
+        <button id="pre-assessment-btn" class="assessment-btn">Take Pre-Assessment</button>
+      </a>
+    </section>
+
+    <!-- Levels -->
+    <section class="levels">
+      {% for i in range(1,4) %}
+      <div class="level-box locked">
+        <h3 class="level-title">Level {{ i }}</h3>
+        <div class="level-buttons">
+          <a href="{{ url_for('study', module=module, track=track, level=i) }}">
+            <button class="study-btn">📘 Study</button>
+          </a>
+          <a href="{{ url_for('practice', module=module, track=track, level=i) }}">
+            <button class="practice-btn">📝 Practice</button>
+          </a>
+        </div>
+      </div>
+      {% endfor %}
+    </section>
+
+
+  </main>
+
+  <script>
+    const moduleName = "{{ module }}";
+    const trackName = "{{ track }}";
+  </script>
+</body>
+</html>

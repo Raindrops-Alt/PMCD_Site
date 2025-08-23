@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{{ track|capitalize }} – {{ module|capitalize }} Level {{ level }} Practice</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='practice.js') }}" defer></script>
+  <canvas id="stars"></canvas>
+</head>
+<body>
+  <div class="background"></div>
+
+  <nav class="navbar">
+    <h2>{{ module|capitalize }} – {{ track|capitalize }} Level {{ level }} Practice</h2>
+    <a href="{{ url_for('category', module=module, track=track) }}" class="back-link">← Back</a>
+  </nav>
+
+  <main class="assessment-container">
+    <!-- Question Section -->
+    <section id="question-box" class="question-box">
+      <h3 id="question-text">Loading question...</h3>
+      <div id="answer-buttons" class="answer-buttons"></div>
+      <button id="next-btn" class="next-btn" style="display:none;">Next</button>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results-box" class="results-box" style="display:none;">
+      <h3>Practice Completed ✅</h3>
+      <p id="score-text"></p>
+      <div id="review-list"></div>
+      <button id="retry-btn" class="nav-btn">Retry Practice</button>
+      <a href="{{ url_for('category', module=module, track=track) }}" class="back-link">Back to Category</a>
+    </section>
+  </main>
+
+  <script>
+    // Pass Flask vars to JS
+    const moduleName = "{{ module }}";
+    const trackName = "{{ track }}";
+    const levelName = "{{ level }}"; // e.g. level1, level2, level3
+  </script>
+</body>
+</html>

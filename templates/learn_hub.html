@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn Hub - FuturePath</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background"></div>
+  <canvas id="stars"></canvas>
+
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">FuturePath</div>
+    <ul>
+      <li><a href="{{ url_for('index') }}">Home</a></li>
+      <li><a href="#">Programs</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><button class="cta">Get Started</button></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-center">
+      <h1>Welcome to the Learning Hub</h1>
+      <p>Explore structured programs, lessons, and projects designed to build real-world skills step by step.</p>
+      <p>Scroll down to study each of our 5 specialized learning modules:</p>
+    </div>
+  </section>
+
+  <section id="modules">
+  <!-- Module 1 -->
+  <div class="module green">
+    <h2>1. Resumes (Professional Preparation) 📄</h2>
+    <p>“Learn how to showcase your skills and experiences on paper.”</p>
+    <div class="track-buttons">
+      <div class="track">
+        <a href="{{ url_for('category', module='resumes', track='beginner') }}">
+          <button class="btn beginner">Beginner</button>
+        </a>
+        <p>Identify the basic sections of a résumé (name, education, skills, work experience) and learn simple formatting rules.</p>
+      </div>
+      <div class="track">
+        <a href="{{ url_for('category', module='resumes', track='advanced') }}">
+          <button class="btn advanced">Advanced</button>
+        </a>
+        <p>Practice tailoring résumés for different job opportunities, writing strong bullet points, and optimizing for career growth.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Module 2 -->
+<div class="module blue">
+  <h2>2. Interviews 🎤</h2>
+  <p>“Build confidence and master the art of first impressions.”</p>
+  <div class="track-buttons">
+    <div class="track">
+      <a href="{{ url_for('category', module='interviews', track='beginner') }}">
+        <button class="btn beginner">Beginner</button>
+      </a>
+      <p>Understand what interviews are, why they matter, and practice simple questions like “Tell me about yourself.”</p>
+    </div>
+    <div class="track">
+      <a href="{{ url_for('category', module='interviews', track='advanced') }}">
+        <button class="btn advanced">Advanced</button>
+      </a>
+      <p>Develop strategies for behavioral questions, body language, STAR method, and following up with professionalism.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Module 3 -->
+<div class="module green">
+  <h2>3. Internships 💼</h2>
+  <p>“Step into the workplace and gain real-world experience.”</p>
+  <div class="track-buttons">
+    <div class="track">
+      <a href="{{ url_for('category', module='internships', track='beginner') }}">
+        <button class="btn beginner">Beginner</button>
+      </a>
+      <p>Learn what internships are, where to find them, and how they help you explore career paths.</p>
+    </div>
+    <div class="track">
+      <a href="{{ url_for('category', module='internships', track='advanced') }}">
+        <button class="btn advanced">Advanced</button>
+      </a>
+      <p>Practice applying, networking with professionals, and maximizing internship experiences to build future job opportunities.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Module 4 -->
+<div class="module blue">
+  <h2>4. Job Applications 📝</h2>
+  <p>“Navigate the process of applying for jobs and opportunities.”</p>
+  <div class="track-buttons">
+    <div class="track">
+      <a href="{{ url_for('category', module='applications', track='beginner') }}">
+        <button class="btn beginner">Beginner</button>
+      </a>
+      <p>Learn about applications, the basic info they ask for, and how to submit them correctly.</p>
+    </div>
+    <div class="track">
+      <a href="{{ url_for('category', module='applications', track='advanced') }}">
+        <button class="btn advanced">Advanced</button>
+      </a>
+      <p>Focus on tailoring applications, writing effective cover letters, and avoiding common mistakes that keep candidates from moving forward.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Module 5 -->
+<div class="module green">
+  <h2>5. Promotions & Career Growth 🚀</h2>
+  <p>“Move from entry-level to leadership with the right skills.”</p>
+  <div class="track-buttons">
+    <div class="track">
+      <a href="{{ url_for('category', module='promotions', track='beginner') }}">
+        <button class="btn beginner">Beginner</button>
+      </a>
+      <p>Understand what promotions are, why they matter, and the basics of good workplace behavior.</p>
+    </div>
+    <div class="track">
+      <a href="{{ url_for('category', module='promotions', track='advanced') }}">
+        <button class="btn advanced">Advanced</button>
+      </a>
+      <p>Learn strategies for standing out at work, asking for promotions, building leadership skills, and setting long-term career goals.</p>
+    </div>
+  </div>
+</div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
