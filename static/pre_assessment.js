@@ -3,139 +3,142 @@
 const questionBank = {
   resumes: {
     beginner: [
-      { question: "What is a resume?", answers: ["A list of friends", "A summary of skills and experience", "A type of letter", "A social media post"], correct: 1 },
-      { question: "Which section should always be included in a resume?", answers: ["Hobbies", "Work Experience", "Favorite color", "Pet's name"], correct: 1 },
-      { question: "What tense should you use for past jobs?", answers: ["Past tense", "Future tense", "Present tense", "Random tense"], correct: 0 },
-      { question: "How long should a resume ideally be?", answers: ["1–2 pages", "5 pages", "10 pages", "1 paragraph"], correct: 0 },
-      { question: "Which font is most appropriate for a resume?", answers: ["Comic Sans", "Times New Roman", "Papyrus", "Chalkboard"], correct: 1 },
-      { question: "Should you include references on your resume?", answers: ["Always", "Never", "Only if asked", "Randomly"], correct: 2 },
-      { question: "Which info is unnecessary?", answers: ["Phone number", "Full name", "Favorite color", "Email"], correct: 2 },
-      { question: "What is the purpose of a resume?", answers: ["To get a job interview", "To decorate a room", "To show friends", "To post online"], correct: 0 },
-      { question: "Should your resume have spelling errors?", answers: ["Yes", "No", "Sometimes", "Depends"], correct: 1 },
-      { question: "Where should your contact info go?", answers: ["At the top", "At the bottom", "In the middle", "On a separate page"], correct: 0 }
+      { question: "What is the main purpose of a resume?", answers: ["Showcase skills", "List hobbies", "Tell your life story", "Replace interview"], correct: 0 },
+      { question: "Which section usually comes first on a resume?", answers: ["Work Experience", "Education", "Contact Info", "References"], correct: 2 },
+      { question: "True or False: A resume should be tailored to each job application.", answers: ["True", "False"], correct: 0 },
+      { question: "Which resume format emphasizes skills over chronological work history?", answers: ["Chronological", "Functional", "Combination", "Targeted"], correct: 1 },
+      { question: "What is a key tip for writing bullet points under work experience?", answers: ["Use full sentences", "Focus on responsibilities only", "Use action verbs and quantify results", "Keep them vague"], correct: 2 },
+      { question: "How long should a student resume typically be?", answers: ["1 page", "2 pages", "3 pages", "As long as needed"], correct: 0 },
+      { question: "When creating a professional summary, what should it highlight?", answers: ["Hobbies and interests", "Work experience and accomplishments relevant to the job", "High school activities", "References"], correct: 1 },
+      { question: "Which is best to include in a skills section?", answers: ["Soft skills only", "Technical skills only", "Relevant skills that match the job posting", "Skills unrelated to the position"], correct: 2 },
+      { question: "True or False: Using too many design elements can distract from content on a resume.", answers: ["True", "False"], correct: 0 },
+      { question: "Which of the following is a recommended way to make a resume easy to scan?", answers: ["Dense paragraphs", "Bullet points and clear headings", "Long lists of hobbies", "Colored fonts everywhere"], correct: 1 }
     ],
     advanced: [
-      { question: "Which action verb is best for describing accomplishments?", answers: ["Managed", "Walked", "Played", "Had"], correct: 0 },
-      { question: "How can you make a resume stand out?", answers: ["Tailor it to the job", "Use bright colors", "Make it long", "Add jokes"], correct: 0 },
-      { question: "Why is quantifying achievements effective?", answers: ["It shows measurable results", "It looks cool", "It fills space", "It confuses employers"], correct: 0 },
-      { question: "Which is the least professional email format?", answers: ["firstname.lastname@email.com", "cooldude123@email.com", "f.lastname@email.com", "first_last@email.com"], correct: 1 },
-      { question: "What is a common mistake to avoid in a resume?", answers: ["Listing relevant skills", "Typos and grammatical errors", "Organizing sections clearly", "Using bullet points"], correct: 1 },
-      { question: "Which resume format highlights skills more than jobs?", answers: ["Functional", "Chronological", "Hybrid", "Creative"], correct: 0 },
-      { question: "What should be avoided in an objective statement?", answers: ["Being vague", "Tailoring to the job", "Mentioning skills", "Keeping it short"], correct: 0 },
-      { question: "How should you handle gaps in employment?", answers: ["Explain briefly", "Ignore them", "Lie", "Put random dates"], correct: 0 },
-      { question: "What’s a strong bullet point example?", answers: ["Improved sales by 20% in 6 months", "Worked hard", "Did my best", "Helped occasionally"], correct: 0 },
-      { question: "How often should you update your resume?", answers: ["Every job change", "Every 10 years", "Never", "Randomly"], correct: 0 }
+      { question: "What is the primary goal of a professional career-focused resume?", answers: ["Highlight personal hobbies", "Demonstrate achievements and impact", "Provide work history only", "List all classes taken"], correct: 1 },
+      { question: "Which section is most important for executive-level resumes?", answers: ["Education", "Professional Summary/Highlights", "References", "Technical Skills"], correct: 1 },
+      { question: "True or False: A well-crafted resume should showcase measurable results.", answers: ["True", "False"], correct: 0 },
+      { question: "When using a combination resume format, what is emphasized?", answers: ["Chronological work history only", "Skills and experience relevance", "Hobbies and interests", "References"], correct: 1 },
+      { question: "Which of these is key when optimizing a resume for automated tracking systems (ATS)?", answers: ["Graphics and images", "Use of standard headings and keywords", "Multiple fonts", "Long paragraphs"], correct: 1 },
+      { question: "How should accomplishments be presented in advanced resumes?", answers: ["As short, quantifiable bullet points", "Full narrative paragraphs", "Listed in chronological order without context", "Left out entirely"], correct: 0 },
+      { question: "True or False: Advanced resumes may include a portfolio or project links.", answers: ["True", "False"], correct: 0 },
+      { question: "When refining a resume for executive roles, what should you minimize?", answers: ["Accomplishments", "Redundant details and minor roles", "Relevant skills", "Professional summaries"], correct: 1 },
+      { question: "Which approach improves readability for high-level positions?", answers: ["Dense text blocks", "Concise, structured layout with headings", "Decorative fonts", "Multiple colors"], correct: 1 },
+      { question: "Why is including leadership experience important on advanced resumes?", answers: ["It fills space", "Demonstrates capability for higher-level responsibilities", "Looks impressive regardless of relevance", "Avoids ATS filters"], correct: 1 }
     ]
   },
 
   interviews: {
     beginner: [
-      { question: "What should you do before an interview?", answers: ["Sleep in", "Research the company", "Ignore it", "Watch TV"], correct: 1 },
-      { question: "How should you dress for most interviews?", answers: ["Casual", "Professional", "Sleepwear", "Sportswear"], correct: 1 },
-      { question: "Should you arrive early or late?", answers: ["Early", "Late", "Exactly on time", "Random time"], correct: 0 },
-      { question: "What is appropriate to say when greeting?", answers: ["Hello, nice to meet you", "Sup bro", "Yo", "Hiya"], correct: 0 },
-      { question: "Should you interrupt the interviewer?", answers: ["Yes", "No", "Sometimes", "Depends"], correct: 1 },
-      { question: "What should you do with your phone?", answers: ["Keep it silent", "Ring loudly", "Take calls", "Ignore it"], correct: 0 },
-      { question: "Is it good to ask questions at the end?", answers: ["Yes", "No", "Never", "Optional"], correct: 0 },
-      { question: "How long should your answers be?", answers: ["Concise and clear", "Long stories", "One word", "Random"], correct: 0 },
-      { question: "Should you maintain eye contact?", answers: ["Yes", "No", "Stare too long", "Close eyes"], correct: 0 },
-      { question: "What is a polite way to end an interview?", answers: ["Thank the interviewer", "Leave silently", "Ignore them", "Yell goodbye"], correct: 0 }
+      { question: "What is the primary purpose of a job interview?", answers: ["Evaluate skills and fit", "Socialize with coworkers", "Check references", "Submit a resume"], correct: 0 },
+      { question: "True or False: Arriving late is acceptable if you call ahead.", answers: ["True", "False"], correct: 1 },
+      { question: "Which type of question asks about past experiences?", answers: ["Behavioral", "Technical", "Hypothetical", "Icebreaker"], correct: 0 },
+      { question: "How should you respond when you don't know an answer?", answers: ["Make something up", "Admit honestly and show willingness to learn", "Stay silent", "Change the topic"], correct: 1 },
+      { question: "Which is appropriate attire for a beginner-level interview?", answers: ["Casual wear", "Professional attire", "Athletic wear", "Pajamas"], correct: 1 },
+      { question: "True or False: Practicing answers ahead of time can improve interview performance.", answers: ["True", "False"], correct: 0 },
+      { question: "What is a key tip for answering 'Tell me about yourself'?", answers: ["Focus on personal hobbies", "Summarize relevant skills and experiences", "Give your life story", "List unrelated achievements"], correct: 1 },
+      { question: "Which body language is recommended in interviews?", answers: ["Crossed arms", "Eye contact and upright posture", "Looking down constantly", "Slouching"], correct: 1 },
+      { question: "True or False: Asking questions at the end of an interview shows interest.", answers: ["True", "False"], correct: 0 },
+      { question: "Why is researching the company before an interview important?", answers: ["To memorize slogans", "To understand role expectations and culture", "To impress with trivia", "Not important at all"], correct: 1 }
     ],
     advanced: [
-      { question: "What’s the STAR method in interviews?", answers: ["Situation, Task, Action, Result", "Start Talking And Reply", "Simple Test And Run", "Situation, Task, Answer, Review"], correct: 0 },
-      { question: "How do you handle behavioral questions?", answers: ["Use examples from experience", "Make up stories", "Ignore them", "Answer vaguely"], correct: 0 },
-      { question: "Why is research about the company important?", answers: ["Shows interest and preparation", "Wastes time", "Irrelevant", "For fun"], correct: 0 },
-      { question: "How should you respond to 'weaknesses' question?", answers: ["Be honest, show improvement", "Lie", "Ignore", "Over-share"], correct: 0 },
-      { question: "How can body language affect impressions?", answers: ["Positive posture helps", "Doesn't matter", "Frown only", "Look away"], correct: 0 },
-      { question: "Should you negotiate salary during the first interview?", answers: ["Usually no", "Always", "Sometimes", "Random"], correct: 0 },
-      { question: "What is a strong closing statement?", answers: ["Express enthusiasm and fit", "Say nothing", "Critique the company", "Talk about hobbies"], correct: 0 },
-      { question: "How do you answer situational questions?", answers: ["Describe your approach and reasoning", "Guess randomly", "Ignore", "Lie"], correct: 0 },
-      { question: "Why is listening important in interviews?", answers: ["Shows respect and comprehension", "Not important", "Just talk", "Ignore"], correct: 0 },
-      { question: "How can you prepare questions for the interviewer?", answers: ["Ask thoughtful questions about role and company", "Ask about salary only", "Don't ask", "Ask about personal life"], correct: 0 }
+      { question: "What is the main goal of advanced interview techniques?", answers: ["Showcase deep expertise and strategic thinking", "Ask unrelated questions", "Tell personal stories only", "Focus on casual conversation"], correct: 0 },
+      { question: "Which type of interview question assesses problem-solving skills?", answers: ["Behavioral", "Technical", "Case or situational", "Icebreaker"], correct: 2 },
+      { question: "True or False: Executive interviews often involve multiple rounds and panel discussions.", answers: ["True", "False"], correct: 0 },
+      { question: "How should you approach negotiating salary in an advanced interview?", answers: ["Wait until the offer and discuss confidently with evidence", "Accept whatever is offered", "Ignore it completely", "Demand without preparation"], correct: 0 },
+      { question: "Which strategy helps convey leadership potential?", answers: ["Citing measurable team achievements", "Listing hobbies", "Discussing personal challenges unrelated to work", "Avoiding questions"], correct: 0 },
+      { question: "Why is storytelling effective in advanced interviews?", answers: ["To fill time", "To illustrate impact, decisions, and outcomes", "To confuse the interviewer", "To share irrelevant experiences"], correct: 1 },
+      { question: "True or False: Panel interviews require awareness of multiple interviewers’ perspectives.", answers: ["True", "False"], correct: 0 },
+      { question: "When asked about weaknesses, what is a strong approach?", answers: ["Admit without context", "Discuss a genuine weakness with steps for improvement", "Say you have none", "Ignore the question"], correct: 1 },
+      { question: "Which approach demonstrates strategic thinking?", answers: ["Sharing examples of long-term solutions and initiatives", "Focusing only on daily tasks", "Talking about hobbies", "Using vague answers"], correct: 0 },
+      { question: "Why is follow-up communication important after an advanced interview?", answers: ["To thank the interviewer and reinforce interest", "To request a higher salary immediately", "To question feedback", "Not necessary"], correct: 0 }
     ]
   },
 
   internships: {
     beginner: [
-      { question: "What is an internship?", answers: ["A temporary job for learning", "A vacation", "A school class", "A game"], correct: 0 },
-      { question: "Who should you contact for internship opportunities?", answers: ["Career office", "Random people", "Friends only", "Ignore emails"], correct: 0 },
-      { question: "Should you dress professionally?", answers: ["Yes", "No", "Casual only", "Always colorful"], correct: 0 },
-      { question: "Is punctuality important?", answers: ["Yes", "No", "Sometimes", "Depends"], correct: 0 },
-      { question: "What should you bring to your first day?", answers: ["Notebook and pen", "Snacks", "Toys", "Nothing"], correct: 0 },
-      { question: "Should you ask questions during internship?", answers: ["Yes", "No", "Ignore", "Optional"], correct: 0 },
-      { question: "Who supervises interns?", answers: ["A mentor or manager", "Friends", "Classmates", "Random person"], correct: 0 },
-      { question: "How long are typical internships?", answers: ["A few weeks to months", "1 day", "5 years", "Random"], correct: 0 },
-      { question: "What is professional behavior?", answers: ["Being respectful and responsible", "Ignoring rules", "Talking loudly", "Random"], correct: 0 },
-      { question: "Why do companies offer internships?", answers: ["To train and evaluate future employees", "Just for fun", "Random", "To fill time"], correct: 0 }
+      { question: "What is the main purpose of an internship?", answers: ["Gain work experience", "Travel for free", "Make friends", "Take classes"], correct: 0 },
+      { question: "True or False: Internships are only for college students.", answers: ["True", "False"], correct: 1 },
+      { question: "Which is a key step in applying for an internship?", answers: ["Sending your resume and cover letter", "Showing up randomly", "Posting on social media", "Asking friends only"], correct: 0 },
+      { question: "How can you make a strong impression as an intern?", answers: ["Complete assigned tasks on time", "Do personal tasks", "Avoid asking questions", "Skip meetings"], correct: 0 },
+      { question: "True or False: Networking is important during an internship.", answers: ["True", "False"], correct: 0 },
+      { question: "Which documents are usually needed to apply for an internship?", answers: ["Resume and cover letter", "Travel itinerary", "High school report card", "Birthday invitation"], correct: 0 },
+      { question: "How should you handle feedback as an intern?", answers: ["Ignore it", "Accept constructively and improve", "Argue with the supervisor", "Quit immediately"], correct: 1 },
+      { question: "Which is an appropriate behavior for a beginner intern?", answers: ["Being punctual and professional", "Skipping work early", "Being informal", "Complaining often"], correct: 0 },
+      { question: "True or False: Internships can help clarify career interests.", answers: ["True", "False"], correct: 0 },
+      { question: "Why is setting goals during an internship important?", answers: ["To track learning and progress", "To fill time", "To show off", "Not important"], correct: 0 }
     ],
     advanced: [
-      { question: "How can an intern add value to a company?", answers: ["Propose ideas, complete tasks effectively", "Ignore work", "Just observe", "Take breaks"], correct: 0 },
-      { question: "Why is networking during internships important?", answers: ["Builds connections and career opportunities", "Not important", "Only social", "Random"], correct: 0 },
-      { question: "What should an intern do if struggling with tasks?", answers: ["Ask for guidance politely", "Ignore", "Quit", "Complain"], correct: 0 },
-      { question: "How can you demonstrate initiative?", answers: ["Take on extra responsibilities thoughtfully", "Wait for orders", "Do nothing", "Random"], correct: 0 },
-      { question: "Why should you document your work?", answers: ["To track progress and achievements", "Not needed", "Random", "Forget it"], correct: 0 },
-      { question: "How do mentors help interns?", answers: ["Provide guidance and feedback", "Ignore", "Only supervise", "Random"], correct: 0 },
-      { question: "How can interns get better evaluations?", answers: ["Communicate clearly and meet deadlines", "Random", "Lie", "Ask for favors"], correct: 0 },
-      { question: "Why is teamwork important?", answers: ["Collaboration improves results", "Solo work is always better", "Random", "Ignore others"], correct: 0 },
-      { question: "How should interns handle mistakes?", answers: ["Admit and learn from them", "Hide", "Blame others", "Ignore"], correct: 0 },
-      { question: "Why should you reflect on your internship?", answers: ["To improve skills and career path", "Random", "Forget", "Ignore"], correct: 0 }
+      { question: "How can an advanced intern maximize value?", answers: ["Take on challenging projects and show initiative", "Do only assigned tasks", "Avoid collaboration", "Stay quiet"], correct: 0 },
+      { question: "Which approach is useful for career strategy through internships?", answers: ["Align projects with future career goals", "Focus only on social activities", "Ignore skill-building opportunities", "Do unrelated tasks"], correct: 0 },
+      { question: "True or False: Leadership opportunities in internships are only for managers.", answers: ["True", "False"], correct: 1 },
+      { question: "What should an advanced intern do at the end of their internship?", answers: ["Reflect on achievements and ask for feedback", "Leave silently", "Request a raise", "Delete all work"], correct: 0 },
+      { question: "Which skill is critical for advanced internship success?", answers: ["Problem-solving and initiative", "Following orders only", "Socializing only", "Ignoring deadlines"], correct: 0 },
+      { question: "How can interns demonstrate strategic thinking?", answers: ["Propose solutions that benefit the team and organization", "Focus solely on personal tasks", "Take minimal responsibility", "Avoid communication"], correct: 0 },
+      { question: "True or False: Networking during advanced internships can lead to job offers.", answers: ["True", "False"], correct: 0 },
+      { question: "Which behavior enhances professional reputation as an intern?", answers: ["Consistently delivering quality work", "Procrastinating", "Skipping assignments", "Arguing with supervisors"], correct: 0 },
+      { question: "Why is mentoring important for advanced interns?", answers: ["To gain guidance and career insight", "To relax", "To avoid work", "To impress others only"], correct: 0 },
+      { question: "How can interns turn an internship into a long-term career opportunity?", answers: ["By building skills, networking, and showing initiative", "By taking breaks often", "By avoiding responsibility", "By hiding achievements"], correct: 0 }
     ]
   },
 
   applications: {
     beginner: [
-      { question: "What is a job application?", answers: ["A form to apply for a job", "A game", "A letter to a friend", "An email"], correct: 0 },
-      { question: "Should you fill out all required fields?", answers: ["Yes", "No", "Optional", "Random"], correct: 0 },
-      { question: "Should you provide accurate info?", answers: ["Yes", "No", "Sometimes", "Depends"], correct: 0 },
-      { question: "What should you attach to an application?", answers: ["Resume", "Vacation photos", "Game scores", "Random"], correct: 0 },
-      { question: "What is the first step in applying?", answers: ["Read instructions", "Guess", "Ignore", "Random"], correct: 0 },
-      { question: "How should you check for mistakes?", answers: ["Review before submitting", "Ignore", "Ask a friend", "Random"], correct: 0 },
-      { question: "Can you submit multiple applications to the same job?", answers: ["No", "Yes if allowed", "Always", "Random"], correct: 1 },
-      { question: "Should you provide references if requested?", answers: ["Yes", "No", "Sometimes", "Random"], correct: 0 },
-      { question: "Is email the proper way to submit?", answers: ["Yes", "No", "Depends", "Random"], correct: 0 },
-      { question: "Why is following instructions important?", answers: ["Shows attention to detail", "Doesn't matter", "Random", "Ignore"], correct: 0 }
+      { question: "What is the first step in a job application?", answers: ["Finding open positions", "Asking for a raise", "Talking to friends only", "Waiting for recruiters"], correct: 0 },
+      { question: "True or False: You should always submit a generic resume.", answers: ["True", "False"], correct: 1 },
+      { question: "What is a cover letter’s purpose?", answers: ["Highlight qualifications and interest in the role", "List hobbies", "Replace the resume", "Request salary"], correct: 0 },
+      { question: "Which is important when filling out an online application?", answers: ["Accuracy and completeness", "Random guessing", "Skipping fields", "Writing stories"], correct: 0 },
+      { question: "True or False: Following up after submitting an application shows professionalism.", answers: ["True", "False"], correct: 0 },
+      { question: "How should you present your experience?", answers: ["Relevant to the job", "Randomly", "Only education", "Only volunteering"], correct: 0 },
+      { question: "Which detail should you avoid including in applications?", answers: ["Irrelevant personal information", "Skills related to the role", "Contact info", "Education"], correct: 0 },
+      { question: "True or False: Reviewing the job description helps tailor your application.", answers: ["True", "False"], correct: 0 },
+      { question: "Why is proofreading your application important?", answers: ["Avoid mistakes and maintain professionalism", "For fun", "To increase length", "It isn’t"], correct: 0 },
+      { question: "What demonstrates attention to detail in applications?", answers: ["Correct spelling and formatting", "Skipping sections", "Using casual language", "Copying others"], correct: 0 }
     ],
     advanced: [
-      { question: "Why tailor an application to a specific job?", answers: ["Demonstrates interest and fit", "Random", "Ignore", "For fun"], correct: 0 },
-      { question: "How do online applications differ from paper?", answers: ["May include additional questions or forms", "No difference", "Random", "Ignore"], correct: 0 },
-      { question: "What is a cover letter?", answers: ["A letter explaining why you fit the job", "A game", "Random", "Ignore"], correct: 0 },
-      { question: "Why should you proofread applications?", answers: ["Avoid mistakes that hurt chances", "Not needed", "Random", "Ignore"], correct: 0 },
-      { question: "How can you show accomplishments in an application?", answers: ["Highlight achievements with metrics", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Why is consistency important?", answers: ["Shows professionalism", "Not important", "Random", "Ignore"], correct: 0 },
-      { question: "How should you handle gaps in work history?", answers: ["Briefly explain and focus on skills", "Lie", "Ignore", "Random"], correct: 0 },
-      { question: "What info is usually requested?", answers: ["Name, contact info, work history", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Why is applying early beneficial?", answers: ["More opportunities and shows initiative", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Should you follow up after submitting?", answers: ["Yes, politely", "No", "Random", "Ignore"], correct: 0 }
+      { question: "How can you optimize job applications for high response?", answers: ["Tailor resumes and cover letters to each job", "Use the same documents for all jobs", "Ignore keywords", "Apply randomly"], correct: 0 },
+      { question: "Which strategy helps in competitive applications?", answers: ["Highlight measurable achievements", "List unrelated experiences", "Include hobbies only", "Skip references"], correct: 0 },
+      { question: "True or False: Advanced applications may require portfolios or project links.", answers: ["True", "False"], correct: 0 },
+      { question: "Why is researching the employer important for advanced applications?", answers: ["Understand role expectations and culture", "To impress with trivia", "To copy answers", "Not needed"], correct: 0 },
+      { question: "Which approach demonstrates professionalism?", answers: ["Careful formatting, complete info, and polite tone", "Messy formatting", "Excessive emojis", "Incomplete info"], correct: 0 },
+      { question: "How can you track multiple job applications efficiently?", answers: ["Use a spreadsheet or tracking system", "Guess deadlines", "Apply randomly", "Ignore responses"], correct: 0 },
+      { question: "True or False: Following up strategically can increase your chances of an interview.", answers: ["True", "False"], correct: 0 },
+      { question: "Which is most important in tailoring an application?", answers: ["Aligning skills and experiences with the job posting", "Copying someone else", "Adding extra unrelated experience", "Writing creatively"], correct: 0 },
+      { question: "Why include metrics in your experience?", answers: ["Show measurable impact", "Fill space", "Avoid ATS", "Not needed"], correct: 0 },
+      { question: "How can networking enhance the job application process?", answers: ["Provide referrals, insights, and access to opportunities", "Isn’t helpful", "Only for socializing", "Avoids applications"], correct: 0 }
     ]
   },
 
   promotions: {
     beginner: [
-      { question: "What is a promotion?", answers: ["A raise or higher position", "A party", "A gift", "Random"], correct: 0 },
-      { question: "Who decides promotions?", answers: ["Managers or supervisors", "Friends", "Colleagues", "Random"], correct: 0 },
-      { question: "Should you perform well to get promoted?", answers: ["Yes", "No", "Sometimes", "Random"], correct: 0 },
-      { question: "Does seniority always guarantee promotion?", answers: ["No", "Yes", "Sometimes", "Random"], correct: 0 },
-      { question: "Can you ask for a promotion?", answers: ["Yes politely", "No", "Random", "Ignore"], correct: 0 },
-      { question: "Why is performance reviews important?", answers: ["Helps evaluate readiness", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "What is a fair promotion process?", answers: ["Based on merit and achievements", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Can teamwork impact promotion?", answers: ["Yes, positive collaboration helps", "No", "Random", "Ignore"], correct: 0 },
-      { question: "Should you update skills for promotion?", answers: ["Yes, to stay competitive", "No", "Random", "Ignore"], correct: 0 },
-      { question: "Why provide feedback in a promotion?", answers: ["Shows engagement and improvement", "Random", "Ignore", "Guess"], correct: 0 }
+      { question: "What is the first step in career growth?", answers: ["Understand your current role and goals", "Demand promotion immediately", "Change jobs randomly", "Ignore feedback"], correct: 0 },
+      { question: "True or False: Performance reviews are opportunities to learn and improve.", answers: ["True", "False"], correct: 0 },
+      { question: "Which is key to receiving constructive feedback?", answers: ["Listen actively and implement suggestions", "Ignore it", "Argue with the reviewer", "Leave immediately"], correct: 0 },
+      { question: "Why is setting short-term career goals important?", answers: ["Track progress and stay motivated", "It isn’t", "To impress others only", "To procrastinate"], correct: 0 },
+      { question: "True or False: Career growth involves both skill development and networking.", answers: ["True", "False"], correct: 0 },
+      { question: "Which is a professional way to ask for feedback?", answers: ["Schedule a meeting and ask specific questions", "Demand a review randomly", "Ignore others", "Send casual text"], correct: 0 },
+      { question: "How can understanding career paths help beginners?", answers: ["Clarifies potential growth opportunities", "Confuses goals", "Doesn’t help", "Only for managers"], correct: 0 },
+      { question: "True or False: Tracking achievements is useful for promotions.", answers: ["True", "False"], correct: 0 },
+      { question: "Which skill is essential for early career growth?", answers: ["Time management and communication", "Only technical skills", "Avoiding challenges", "Focusing on hobbies"], correct: 0 },
+      { question: "Why is being proactive important in career development?", answers: ["Shows initiative and readiness for more responsibility", "Fills time", "Looks good superficially", "Is unnecessary"], correct: 0 }
     ],
     advanced: [
-      { question: "How can you prepare for a promotion?", answers: ["Develop skills, take initiative, document achievements", "Do nothing", "Random", "Ignore"], correct: 0 },
-      { question: "Why is leadership important?", answers: ["Demonstrates capability for higher roles", "Not needed", "Random", "Ignore"], correct: 0 },
-      { question: "How do networking and visibility impact promotion?", answers: ["Shows your contribution to key stakeholders", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Why is feedback important?", answers: ["Guides improvement and readiness", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "What is merit-based promotion?", answers: ["Promotion based on performance and results", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "How should you handle competition?", answers: ["Stay professional and highlight strengths", "Ignore", "Random", "Guess"], correct: 0 },
-      { question: "Why track achievements?", answers: ["Provides evidence for readiness", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "How can you demonstrate value?", answers: ["Show measurable results and initiative", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "How can you improve soft skills?", answers: ["Practice communication and teamwork", "Random", "Ignore", "Guess"], correct: 0 },
-      { question: "Why self-assessment matters?", answers: ["Identifies areas to grow and prepare", "Random", "Ignore", "Guess"], correct: 0 }
+      { question: "What is the focus of strategic career planning?", answers: ["Aligning actions with long-term goals", "Only immediate tasks", "Randomly pursuing opportunities", "Avoiding feedback"], correct: 0 },
+      { question: "Which demonstrates leadership and influence?", answers: ["Mentoring colleagues and leading initiatives", "Only doing personal tasks", "Avoiding responsibility", "Delegating everything"], correct: 0 },
+      { question: "True or False: Understanding organizational strategy can help in career advancement.", answers: ["True", "False"], correct: 0 },
+      { question: "How can executives use feedback effectively?", answers: ["Integrate it into growth strategies and decision-making", "Ignore it", "Only discuss with peers", "Criticize the reviewer"], correct: 0 },
+      { question: "Which approach shows adaptability in career growth?", answers: ["Learning new skills aligned with evolving roles", "Doing the same tasks repeatedly", "Avoiding challenges", "Only managing current tasks"], correct: 0 },
+      { question: "Why is networking critical for advanced career growth?", answers: ["Opens opportunities, mentorship, and influence", "Not needed", "Only for socializing", "Avoid work"], correct: 0 },
+      { question: "True or False: Advanced career planning requires both short-term and long-term goal alignment.", answers: ["True", "False"], correct: 0 },
+      { question: "Which behavior enhances executive reputation?", answers: ["Consistently delivering results and demonstrating vision", "Minimal effort", "Avoiding responsibility", "Ignoring strategy"], correct: 0 },
+      { question: "How can mentoring impact career advancement?", answers: ["Develops talent and strengthens networks", "Only distracts from work", "Is optional and unhelpful", "Reduces influence"], correct: 0 },
+      { question: "Why is self-reflection important at advanced career levels?", answers: ["Helps assess growth, strengths, and areas for improvement", "Wastes time", "For appearances only", "Avoids responsibilities"], correct: 0 }
     ]
   }
 };
+
+
+
 
 
 // Grab the right questions for the loaded module/track

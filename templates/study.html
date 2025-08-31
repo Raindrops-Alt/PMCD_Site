@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ module|capitalize }} – {{ track|capitalize }} Level {{ level }} Study</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='study.js') }}" defer></script>
+</head>
+<body>
+  <div class="background"></div>
+
+  <nav class="navbar">
+    <h2>{{ module|capitalize }} – {{ track|capitalize }} Level {{ level }} Study</h2>
+    <a href="{{ url_for('category', module=module, track=track) }}" class="back-link">← Back</a>
+  </nav>
+
+  <main class="category-container">
+    <!-- Study Content -->
+    <section class="study-section">
+      <div class="study-content" style="white-space: pre-line; font-size: 1.2rem; line-height: 1.6;">
+        Loading lesson content...
+      </div>
+    </section>
+
+   <!-- AI Chatbox Section -->
+    <section class="questions-section">
+      <h3>AI Study Assistant</h3>
+      <div id="chatbox" class="chatbox">
+        <div id="chat-messages" class="chat-messages">
+          <div class="message bot">Hi! I’m your study assistant. Ask me anything about this lesson.</div>
+        </div>
+        <div class="chat-input-container">
+          <input type="text" id="chat-input" placeholder="Type your question..." />
+          <button id="send-btn">Send</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const moduleName = "{{ module }}";
+    const trackName = "{{ track }}";
+    const levelName = "{{ level }}"; // matches studyBank key
+  </script>
+</body>
+</html>

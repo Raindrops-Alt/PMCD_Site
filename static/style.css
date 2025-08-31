@@ -470,7 +470,15 @@ body {
   padding: 2rem;
   gap: 2rem;
 }
+.study-content p {
+  margin-top: 3rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
 
+.questions-section {
+  margin-top: 20rem;
+}
 .question-box, .results-box {
   background: rgba(30,30,40,0.85);
   color: #fff;

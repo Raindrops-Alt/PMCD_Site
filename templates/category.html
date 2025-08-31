@@ -36,7 +36,7 @@
     <section class="levels">
       {% for i in range(1,4) %}
       <div class="level-box locked">
-        <h3 class="level-title">Level {{ i }}</h3>
+        <h3 class="level-title">Section {{ i }}</h3>
         <div class="level-buttons">
           <a href="{{ url_for('study', module=module, track=track, level=i) }}">
             <button class="study-btn">📘 Study</button>
